@@ -1,8 +1,9 @@
+
 <div align="center">
 
-<img src="assets/mridul-header.svg" width="100%" alt="MRIDUL.EXE — Software Engineer"/>
+<img src="mridul-header.svg" width="100%" alt="MRIDUL.EXE — Software Engineer"/>
 
-<img src="assets/mridul-boot.gif" width="100%" alt="Animated MRIDUL.EXE boot sequence"/>
+<img src="mridul-boot.gif" width="100%" alt="Animated MRIDUL.EXE boot sequence"/>
 
 [![GitHub](https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=E2E8F0)](https://github.com/mridul01r)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/mridul-rakhecha-926a41365/)
@@ -14,104 +15,114 @@
 ---
 
 <div align="center">
-<img src="assets/capability-scan.gif" width="100%" alt="Animated engineering capability scan"/>
+<img src="capability-scan.gif" width="100%" alt="Engineering capability scan"/>
 </div>
 
-## `01 // IDENTITY`
+## 01 / The developer behind the code
 
-```text
-NAME           Mridul Rakhecha
-ROLE           Software Engineer
-FOCUS          Java / Spring Boot / Backend Development
-LOCATION       India
-PROBLEM SOLVING 400+ LeetCode problems
-```
+I'm Mridul, a Software Engineer focused on Java backend development and full-stack product engineering. I enjoy turning business requirements into reliable applications — from designing database-backed workflows to building secure APIs and practical user interfaces.
 
-I build backend services, database-driven applications, RESTful and GraphQL APIs, and full-stack products. I enjoy solving engineering problems, designing reliable application workflows, and turning ideas into useful software.
+My strongest experience is with Java, Spring Boot, SQL databases, API development, authentication, and role-based access control. I also enjoy algorithmic problem-solving, with 400+ problems solved on LeetCode.
 
 **Currently exploring:** CI/CD pipelines and cloud infrastructure.
 
-**Architecture knowledge:** System Design fundamentals, Microservices concepts, and software engineering best practices.
+## 02 / Engineering toolkit
 
-## `02 // ENGINEERING ARSENAL`
-
-| DOMAIN | STACK |
+| Area | Technologies and concepts |
 |---|---|
-| Languages | Java, Python, SQL, JavaScript, TypeScript, C++ |
+| Programming | Java, Python, SQL, JavaScript, TypeScript, C++ |
 | Backend | Spring Boot, Spring Security, Hibernate, JPA, Django, Node.js, Express |
-| APIs & Security | REST, GraphQL, JWT, Authentication, Authorization, RBAC |
+| APIs & security | REST, GraphQL, JWT, authentication, authorization, RBAC |
 | Databases | PostgreSQL, MySQL, MongoDB |
-| ORM & Build | Prisma, Flyway, Maven |
+| Data & build tools | Prisma, Flyway, Maven |
 | Frontend | React, Next.js, HTML5, CSS3 |
-| Tools | Git, GitHub, Vite, Tauri, Socket.IO |
-| Containerization | Docker, Dockerfile, Docker image creation |
+| Developer tools | Git, GitHub, Vite, Tauri, Socket.IO |
+| Container tooling | Dockerfile creation and Docker image builds |
 | Architecture knowledge | System Design fundamentals, Microservices concepts, software design principles |
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=java,spring,python,js,ts,cpp,react,nextjs,django,nodejs,postgres,mysql,mongodb,docker,git,github,linux,vscode&perline=9" alt="Technology icons"/>
 </div>
 
-## `03 // MISSION LOG`
+## 03 / Selected work
 
 <div align="center">
-<img src="assets/project-1.svg" width="100%" alt="TrustKhata project card"/>
+<img src="project-1.svg" width="100%" alt="TrustKhata project card"/>
 </div>
 
-### TRUSTKHATA — Retail ERP & Business Management
+### TrustKhata — Retail ERP and business management
 
-`Java` `Spring Boot` `Spring Security` `PostgreSQL` `React` `TypeScript` `Tauri`
+A retail operations platform bringing everyday business workflows into one place.
 
-- Built 6 core modules for POS billing, inventory, customer and supplier records, purchase orders, expenses, and reporting.
-- Designed 25+ REST API endpoints using Spring Boot, JPA/Hibernate, and PostgreSQL.
-- Implemented stateless authentication and RBAC using Spring Security and JWT.
-- Created 5 automated business reports, including GST, sales analytics, stock status, and P&L.
+- Developed six core modules for POS billing, inventory, customer and supplier records, purchase orders, expenses, and reporting.
+- Designed 25+ REST API endpoints with Spring Boot, JPA/Hibernate, and PostgreSQL.
+- Implemented stateless authentication and role-based access control using Spring Security and JWT.
+- Built five automated business reports, including GST, sales analytics, stock status, and profit and loss.
 
-[ACCESS REPOSITORY →](https://github.com/mridul01r/TrustKhata)
+**Stack:** Java · Spring Boot · Spring Security · PostgreSQL · Flyway · React · TypeScript · Tauri
+
+[Explore TrustKhata →](https://github.com/mridul01r/TrustKhata)
 
 <div align="center">
-<img src="assets/project-2.svg" width="100%" alt="MenuFlow project card"/>
+<img src="project-2.svg" width="100%" alt="MenuFlow project card"/>
 </div>
 
-### MENUFLOW — Multi-Tenant Restaurant Management
+### MenuFlow — Multi-tenant restaurant management
 
-`Next.js` `React` `TypeScript` `Prisma` `PostgreSQL` `Socket.IO` `GraphQL`
+A restaurant operations platform designed around role-specific workflows and real-time updates.
 
-- Developed a multi-tenant platform supporting 5 RBAC roles: owners, managers, chefs, cashiers, and waiters.
-- Modeled 8 core relational entities using Prisma and PostgreSQL.
-- Integrated real-time workflows using Socket.IO for order updates, waiter calls, and bill requests.
-- Built GraphQL and REST API interfaces with an analytics dashboard.
+- Built support for five roles: owners, managers, chefs, cashiers, and waiters.
+- Modeled eight core relational entities with Prisma and PostgreSQL.
+- Integrated Socket.IO for order updates, waiter calls, and bill requests.
+- Developed GraphQL and REST API interfaces alongside an operations analytics dashboard.
 
-[ACCESS REPOSITORY →](https://github.com/mridul01r/menuflow-)
+**Stack:** Next.js · React · TypeScript · Prisma · PostgreSQL · Socket.IO · GraphQL
+
+[Explore MenuFlow →](https://github.com/mridul01r/menuflow-)
 
 <div align="center">
-<img src="assets/project-3.svg" width="100%" alt="Theme Marketplace project card"/>
+<img src="project-3.svg" width="100%" alt="Theme Marketplace project card"/>
 </div>
 
-### THEME MARKETPLACE — Customizable Search Workspace
+### Customizable Search Workspace & Theme Marketplace
 
-`Java` `Spring Boot` `JPA` `JWT` `React` `JavaScript`
+A configurable workspace with reusable widgets and a complete theme publishing workflow.
 
-- Built a customizable search workspace with 10+ draggable and resizable widgets.
-- Implemented a 7-stage theme lifecycle: create, save, preview, publish, unpublish, search, and rate.
-- Developed modular Spring Boot REST services using JPA and JWT.
+- Created a search workspace with 10+ draggable and resizable widgets.
+- Implemented a seven-stage theme lifecycle: create, save, preview, publish, unpublish, search, and rate.
+- Built modular Spring Boot REST services using JPA and JWT, paired with reusable React components.
 
-[EXPLORE MY REPOSITORIES →](https://github.com/mridul01r?tab=repositories)
+**Stack:** Java · Spring Boot · JPA · JWT · React · JavaScript
 
-## `04 // SYSTEM BLUEPRINT`
+[Browse my repositories →](https://github.com/mridul01r?tab=repositories)
+
+## 04 / How I think about engineering
+
+I value clear interfaces, maintainable code, secure access control, and data models that reflect real business workflows.
+
+**Hands-on experience**
+- Backend and full-stack application development
+- REST API design and implementation
+- Relational database modeling
+- Authentication, authorization, and RBAC
+- Dockerfile creation and building Docker images
+
+**Architecture knowledge**
+- System Design fundamentals
+- Microservices architecture concepts
+- Software design principles and engineering best practices
+
+**Currently learning**
+- CI/CD pipelines
+- Cloud infrastructure
 
 <div align="center">
-<img src="assets/engineering-map.svg" width="100%" alt="Illustrative engineering stack map"/>
+<img src="engineering-map.svg" width="100%" alt="Illustrative engineering technology map"/>
 </div>
 
-**Architecture & engineering concepts:** System Design fundamentals, Microservices architecture concepts, software design principles, relational database design, authentication, authorization, and RBAC.
+<sub>The diagram is a high-level illustration of technologies and areas I work with or study; it is not a deployment diagram for a single project.</sub>
 
-**Hands-on tooling:** Docker image creation and application containerization.
-
-**Currently exploring:** CI/CD pipelines and cloud infrastructure.
-
-*The diagram is an illustrative view of technologies and concepts, not a claim that every project uses this exact architecture.*
-
-## `05 // PERFORMANCE TELEMETRY`
+## 05 / GitHub activity
 
 <div align="center">
 
@@ -122,20 +133,19 @@ I build backend services, database-driven applications, RESTful and GraphQL APIs
 
 </div>
 
-## `06 // PROBLEM SOLVING`
+## 06 / Problem solving
 
-```text
-LEETCODE       400+ PROBLEMS SOLVED
-CODEFORCES     900+ CONTEST RATING
-FOCUS          DATA STRUCTURES / ALGORITHMS / PROBLEM SOLVING
-```
+<div align="center">
 
-[OPEN LEETCODE PROFILE →](https://leetcode.com/u/Mridul_Rakhecha/)  
-[OPEN CODEFORCES PROFILE →](https://codeforces.com/profile/MridulRakhecha)
+**400+** LeetCode problems solved &nbsp;·&nbsp; **900+** Codeforces contest rating
 
-## `07 // CONNECTION ESTABLISHED`
+[LeetCode profile →](https://leetcode.com/u/Mridul_Rakhecha/) &nbsp; / &nbsp; [Codeforces profile →](https://codeforces.com/profile/MridulRakhecha)
 
-I'm interested in Software Engineering and Backend Development opportunities, collaborative engineering teams, and challenging product problems.
+</div>
+
+## 07 / Let's connect
+
+I'm interested in Software Engineering and Backend Development opportunities, collaborative teams, and challenging product problems.
 
 <div align="center">
 
@@ -144,8 +154,8 @@ I'm interested in Software Engineering and Backend Development opportunities, co
 
 <br/>
 
-`[ END OF TRANSMISSION ]`
+`MRIDUL.EXE // END OF TRANSMISSION`
 
-**BUILD. BREAK. LEARN. REPEAT.**
+**Build thoughtfully. Learn continuously. Ship with purpose.**
 
 </div>
