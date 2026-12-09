@@ -1,173 +1,210 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0891B2&height=200&section=header&text=MRIDUL%20RAKHECHA&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20%7C%20Backend%20Development&descAlignY=60&descSize=15" width="100%"/>
+# `MRIDUL.EXE`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Building+Scalable+Applications;Spring+Boot+%7C+PostgreSQL+%7C+React;400%2B+DSA+Problems+Solved;Exploring+System+Design+%26+Microservices" />
+### SOFTWARE ENGINEER // BACKEND SYSTEMS
 
-<br/>
+`[ SYSTEM STATUS: ONLINE ]` ` [ BUILD: CONTINUOUS ]`
 
-<a href="https://github.com/mridul01r">
-<img src="https://komarev.com/ghpvc/?username=mridul01r&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS"/>
-</a>
+**I build software that solves real problems.**
 
-</div>
+Java • Spring Boot • SQL • Backend Engineering
 
----
-
-## 👨‍💻 About Me
-
-I'm a Software Engineer interested in building scalable backend systems, database-driven applications, and full-stack products.
-
-- 💻 Strong focus on Java, Spring Boot and Backend Engineering.
-- 🏗️ Experience building RESTful APIs and multi-tenant applications.
-- 🔐 Interested in secure authentication, RBAC and database architecture.
-- 🧠 Solved 400+ DSA problems on LeetCode.
-- 🚀 Currently exploring Docker, CI/CD, System Design and Microservices.
-- 🎯 Interested in Software Engineering and Backend Development opportunities.
-
----
-
-## 🛠️ Technical Arsenal
-
-<div align="center">
-
-**Programming Languages**
-
-<img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts" />
-
-**Backend Development**
-
-<img src="https://skillicons.dev/icons?i=spring,django,nodejs,express" />
-
-**Frontend Development**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css" />
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
-
-**Tools & Technologies**
-
-<img src="https://skillicons.dev/icons?i=git,github,maven,vite,docker,vscode,linux" />
-
-</div>
-
-**Additional Technologies:** Spring Security, Hibernate, JPA, Prisma ORM, Flyway, JWT, GraphQL, REST APIs, Socket.IO, Tauri.
-
-**Currently Learning:** Docker, CI/CD Pipelines, System Design, Microservices and Cloud Infrastructure.
-
----
-
-## 🚀 Featured Projects
-
-### 01. TrustKhata
-**Retail ERP & Business Management Platform**
-
-`Java` `Spring Boot` `Spring Security` `PostgreSQL` `React` `TypeScript`
-
-- Developed 6 core business modules covering POS, inventory, suppliers, customers, purchase orders and expenses.
-- Built 25+ RESTful API endpoints.
-- Implemented JWT authentication and Role-Based Access Control.
-- Created 5 automated business reports with PDF exports and Excel imports.
-- Developed 10+ frontend pages and integrated a Tauri desktop client.
-
-[Explore Repository](https://github.com/mridul01r/TrustKhata)
-
----
-
-### 02. MenuFlow
-**Multi-Tenant Restaurant Management Platform**
-
-`Next.js` `React` `TypeScript` `PostgreSQL` `Prisma` `Socket.IO` `GraphQL`
-
-- Designed a multi-tenant platform supporting 5 RBAC user roles.
-- Modeled 8 core relational database entities.
-- Implemented real-time restaurant workflows using Socket.IO.
-- Built GraphQL and REST API interfaces.
-- Developed analytics dashboards for restaurant operations.
-
-[Explore Repository](https://github.com/mridul01r/menuflow-)
-
----
-
-### 03. Customizable Search Workspace & Theme Marketplace
-
-`Java` `Spring Boot` `JPA` `JWT` `React` `JavaScript`
-
-- Built a customizable workspace with 10+ draggable and resizable widgets.
-- Implemented a 7-stage theme lifecycle.
-- Developed modular backend services using Spring Boot.
-- Integrated reusable React components and separated business logic.
-
-[Explore My GitHub](https://github.com/mridul01r)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mridul01r&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mridul01r&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mridul01r&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+[ GitHub ](https://github.com/mridul01r) · [ LinkedIn ](https://www.linkedin.com/in/mridul-rakhecha-926a41365/) · [ LeetCode ](https://leetcode.com/u/Mridul_Rakhecha/)
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
+<pre>
+┌──────────────────────────────────────────────────────────────┐
+│  MRIDUL.EXE / ENGINEERING CONTROL CENTER                     │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│  IDENTITY       SOFTWARE ENGINEER                             │
+│  SPECIALIZATION BACKEND DEVELOPMENT                           │
+│  LOCATION       INDIA                                         │
+│  STATUS         BUILDING / LEARNING / IMPROVING               │
+│                                                              │
+│  ──────────────────────────────────────────────────────────  │
+│                                                              │
+│  > Loading developer profile...                               │
+│  > Loading engineering capabilities...                        │
+│  > Loading active projects...                                 │
+│  > System ready.                                              │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+</pre>
+
+## `01` / DEVELOPER PROFILE
+
+I'm a Software Engineer focused on backend development, database-driven applications, and building reliable software products.
+
+My work revolves around Java, Spring Boot, API development, database architecture, and full-stack engineering.
+
+**Current engineering interests**
+
+- Backend architecture and scalable applications.
+- RESTful API development and secure authentication.
+- Database modeling and optimization.
+- System Design fundamentals and Microservices concepts.
+- Containerization with Docker.
+- CI/CD automation.
+
+---
+
+## `02` / ENGINEERING ARSENAL
+
+| DOMAIN | TECHNOLOGIES |
+|:---|:---|
+| `LANGUAGES` | Java, Python, JavaScript, TypeScript, SQL, C++ |
+| `BACKEND` | Spring Boot, Spring Security, Hibernate, JPA, Django, Node.js, Express |
+| `FRONTEND` | React, Next.js, HTML5, CSS3 |
+| `DATABASE` | PostgreSQL, MySQL, MongoDB |
+| `ORM & TOOLS` | Prisma, Flyway, Maven, Vite, Tauri |
+| `REALTIME & API` | REST, GraphQL, JWT, Socket.IO |
+| `CONTAINERIZATION` | Docker, Docker Image Creation |
+| `ARCHITECTURE KNOWLEDGE` | System Design, Microservices Concepts, Software Design Principles |
+| `DEVOPS LEARNING` | CI/CD Pipelines |
+
+### Technology Interface
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mridul01r/mridul01r/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://skillicons.dev/icons?i=java,spring,python,js,ts,cpp,react,nextjs,django,nodejs,postgres,mysql,mongodb,docker,git,github,linux,vscode&perline=9"/>
 
 </div>
 
 ---
 
-## 🏆 Achievements
+## `03` / MISSION LOG — FEATURED PROJECTS
 
-<div align="center">
+### [01] TRUSTKHATA
+`RETAIL ERP / BUSINESS MANAGEMENT`
 
-<img src="https://github-profile-trophy.vercel.app/?username=mridul01r&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%"/>
+**Mission:** Build a unified platform for retail business operations.
 
-</div>
+- 6 core business modules.
+- 25+ RESTful API endpoints.
+- JWT authentication and RBAC.
+- 5 automated business reports.
+- React + TypeScript frontend.
+- Tauri desktop integration.
 
-- 🥇 Solved 400+ Data Structures and Algorithms problems on LeetCode.
-- ⚡ Achieved 900+ competitive programming rating on Codeforces.
+`JAVA` `SPRING BOOT` `SPRING SECURITY` `POSTGRESQL` `REACT`
+
+[ ACCESS REPOSITORY →](https://github.com/mridul01r/TrustKhata)
 
 ---
 
-## 📫 Connect With Me
+### [02] MENUFLOW
+`MULTI-TENANT / RESTAURANT MANAGEMENT`
+
+**Mission:** Build a restaurant management platform with real-time workflows.
+
+- Multi-tenant architecture.
+- 5 distinct RBAC roles.
+- 8 relational database entities.
+- Real-time communication using Socket.IO.
+- GraphQL and REST APIs.
+- Restaurant analytics dashboard.
+
+`NEXT.JS` `TYPESCRIPT` `PRISMA` `POSTGRESQL` `SOCKET.IO`
+
+[ ACCESS REPOSITORY →](https://github.com/mridul01r/menuflow-)
+
+---
+
+### [03] THEME MARKETPLACE
+`CUSTOMIZABLE WORKSPACE / WEB APPLICATION`
+
+**Mission:** Create a customizable search workspace and theme ecosystem.
+
+- 10+ draggable and resizable widgets.
+- 7-stage theme lifecycle.
+- Modular Spring Boot backend.
+- JWT authentication.
+- Reusable React components.
+
+`JAVA` `SPRING BOOT` `JPA` `JWT` `REACT`
+
+[ EXPLORE GITHUB →](https://github.com/mridul01r)
+
+---
+
+## `04` / ENGINEERING KNOWLEDGE
+
+**PRACTICAL EXPERIENCE**
+
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Database Design
+- Authentication & Authorization
+- Role-Based Access Control
+- REST API Development
+- Docker Image Creation
+
+**ARCHITECTURE & DESIGN KNOWLEDGE**
+
+- System Design Fundamentals
+- Microservices Architecture Concepts
+- Software Design Principles
+- Scalable Application Design
+- Backend Best Practices
+
+**CURRENTLY EXPLORING**
+
+- CI/CD Pipelines
+- Cloud Infrastructure
+
+---
+
+## `05` / PERFORMANCE METRICS
 
 <div align="center">
 
-<a href="https://github.com/mridul01r">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://github-readme-stats.vercel.app/api?username=mridul01r&show_icons=true&theme=transparent&hide_border=true&title_color=22D3EE&icon_color=22D3EE&text_color=94A3B8"/>
 
-<a href="https://www.linkedin.com/in/mridul-rakhecha-926a41365/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mridul01r&theme=transparent&hide_border=true&ring=22D3EE&fire=4ADE80&currStreakLabel=22D3EE"/>
 
-<a href="https://leetcode.com/u/Mridul_Rakhecha/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mridul01r&layout=compact&theme=transparent&hide_border=true&title_color=22D3EE"/>
 
-<a href="https://github.com/mridul01r">
-<img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+</div>
 
-<br/><br/>
+---
 
-**Building. Learning. Improving.**
+## `06` / PROBLEM SOLVING RECORD
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:164E63,100:0F172A&height=100&section=footer" width="100%"/>
+<pre>
+  LEETCODE       400+ PROBLEMS SOLVED
+  CODEFORCES     900+ CONTEST RATING
+
+  FOCUS          DSA / ALGORITHMS / PROBLEM SOLVING
+</pre>
+
+[ OPEN LEETCODE PROFILE →](https://leetcode.com/u/Mridul_Rakhecha/)
+
+[ OPEN CODEFORCES PROFILE →](https://codeforces.com/profile/MridulRakhecha)
+
+---
+
+## `07` / ESTABLISH CONNECTION
+
+Interested in software engineering, backend development, and building meaningful products.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mridul01r)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/mridul-rakhecha-926a41365/)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-111827?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Mridul_Rakhecha/)
+
+</div>
+
+<div align="center">
+
+### `END OF TRANSMISSION`
+
+**BUILD. BREAK. LEARN. REPEAT.**
 
 </div>
