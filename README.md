@@ -122,16 +122,18 @@ I value clear interfaces, maintainable code, secure access control, and data mod
 
 <sub>The diagram is a high-level illustration of technologies and areas I work with or study; it is not a deployment diagram for a single project.</sub>
 
+
 ## 05 / GitHub activity
 
-<div align="center">
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=mridul01r&show_icons=true&hide_border=true&bg_color=070B12&title_color=22D3EE&icon_color=4ADE80&text_color=CBD5E1&rank_icon=github" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=mridul01r&hide_border=true&background=070B12&ring=22D3EE&fire=4ADE80&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=mridul01r&show_icons=true&hide_border=true&bg_color=070B12&title_color=22D3EE&icon_color=4ADE80&text_color=CBD5E1&rank_icon=github" width="49%" alt="GitHub statistics"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mridul01r&hide_border=true&background=070B12&ring=22D3EE&fire=4ADE80&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B" width="49%" alt="GitHub contribution streak"/>
+<p align="center">
+  <img width="55%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mridul01r&layout=compact&hide_border=true&bg_color=070B12&title_color=22D3EE&text_color=CBD5E1" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mridul01r&layout=compact&hide_border=true&bg_color=070B12&title_color=22D3EE&text_color=CBD5E1" width="48%" alt="Most used languages"/>
-
-</div>
 
 ## 06 / Problem solving
 
