@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d18"/><stop offset="1" stop-color="#102638"/></linearGradient><pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#164e63" stroke-opacity=".35"/></pattern></defs>
+<rect width="900" height="220" rx="16" fill="url(#g)" stroke="#164e63"/>
+<rect width="900" height="220" rx="16" fill="url(#p)"/>
+<rect x="0" y="0" width="8" height="220" rx="4" fill="#a78bfa"/>
+<text x="38" y="48" fill="#a78bfa" font-family="monospace" font-size="15" letter-spacing="3">MISSION // 03</text>
+<text x="38" y="104" fill="#f8fafc" font-family="monospace" font-size="35" font-weight="700">THEME MARKETPLACE</text>
+<text x="40" y="140" fill="#cbd5e1" font-family="monospace" font-size="16">CUSTOMIZABLE SEARCH WORKSPACE</text>
+<text x="40" y="177" fill="#67e8f9" font-family="monospace" font-size="14">JAVA  •  SPRING BOOT  •  REACT</text>
+<text x="860" y="200" fill="#94a3b8" font-family="monospace" font-size="12" text-anchor="end">10+ WIDGETS  /  7-STAGE THEME LIFECYCLE</text>
+<circle cx="820" cy="64" r="28" fill="none" stroke="#a78bfa" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="820" cy="64" r="17" fill="none" stroke="#a78bfa" stroke-opacity=".8" stroke-dasharray="3 5"/>
+<path d="M820 26V102M782 64H858" stroke="#a78bfa" stroke-opacity=".25"/>
+</svg>

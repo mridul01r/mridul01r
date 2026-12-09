@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050812"/><stop offset=".55" stop-color="#0b1b2b"/><stop offset="1" stop-color="#063b4a"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" x2="1"><stop stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#164e63" stroke-opacity=".35" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="330" rx="18" fill="url(#grid)"/>
+<path d="M0 260H1200M0 72H1200" stroke="#155e75" stroke-opacity=".55"/>
+<path d="M40 35h160M1000 295h160" stroke="#22d3ee" stroke-width="2" opacity=".7"/>
+<circle cx="1030" cy="112" r="120" fill="none" stroke="#0891b2" stroke-opacity=".18"/>
+<circle cx="1030" cy="112" r="88" fill="none" stroke="#22d3ee" stroke-opacity=".25" stroke-dasharray="4 9"/>
+<circle cx="1030" cy="112" r="55" fill="none" stroke="#22d3ee" stroke-opacity=".3"/>
+<path d="M910 112h240M1030 -8v240" stroke="#22d3ee" stroke-opacity=".18"/>
+<g fill="#67e8f9" font-family="monospace" font-size="13" letter-spacing="2">
+ <text x="58" y="54">ENGINEERING PROFILE // 001</text>
+ <text x="58" y="288">JAVA  /  SPRING BOOT  /  BACKEND SYSTEMS</text>
+ <text x="1030" y="260" text-anchor="middle">SYS.ONLINE</text>
+</g>
+<text x="56" y="158" fill="#ecfeff" font-family="monospace" font-size="67" font-weight="700" letter-spacing="-3" filter="url(#glow)">MRIDUL.EXE</text>
+<text x="60" y="202" fill="#a5f3fc" font-family="monospace" font-size="20" letter-spacing="2">MRIDUL RAKHECHA</text>
+<text x="60" y="236" fill="#94a3b8" font-family="monospace" font-size="15">SOFTWARE ENGINEER  //  BUILDING SYSTEMS THAT MATTER</text>
+<rect x="58" y="306" width="330" height="3" fill="url(#line)"/>
+<rect x="58" y="306" width="110" height="3" fill="#22d3ee" opacity=".9"/>
+</svg>
